@@ -1,0 +1,20 @@
+REFLECTION LAKE | 2D ASSETS
+
+Open Preview.png to browse examples from all four crossings.
+
+UNITY
+1. Extract this ZIP. Open your Unity project.
+2. Copy the ReflectionLake2D folder from the extracted Assets folder into your project’s Assets folder, including the .meta files.
+3. In the Project window, open ReflectionLake2D > Character > Surface and drag Idle into the Scene.
+The PNGs have single-sprite import settings, centered pivots and 100 pixels per unit. All artwork uses the same 2× export scale.
+
+BACKGROUNDS
+Each crossing has ten layers, all 1920 × 856. Place the ten sprites at the same position and set Order in Layer from 1 through 10 to match the filenames. Layer 1 includes the sky gradient; the landscape layers include their upside-down copies. Layer 9 tints the water and layer 10 draws its edge. Place terrain, props and characters above the backgrounds.
+
+SPRITES AND ANIMATION
+Character contains idle and eight aligned walking frames for each world. The center of each canvas is the character’s feet. Flip X to face left. The game rotates the idle/walking pose during dives and reuses it for jumps.
+Ferry contains a combined idle sprite, eight rowing frames, and separate hull, ferryman, oar and lantern pieces. Row frames share one canvas size. To line up the idle and moving ferry, use their deck anchors measured from the PNG’s top left: idle (172,74), rowing (204,74).
+Props contains both bells with posts, separate posts and bells, jetties, houses and arch states. Reflection variants already have their underwater orientation. Flip Y and reduce opacity for the ferry’s water reflection.
+Terrain contains each crossing’s banks, rocks and ledges at their authored widths. Effects includes dive ripples, bell rings, collectible lights and a foot shadow.
+For a starting animation speed use 12–16 fps for walking and 7 fps for ripples. Play the dive ripple once. Loop the walk and rowing frames in filename order.
+Audio/SilentBell.wav is the four-tone bell from the prototype rendered to a mono 44.1 kHz PCM file. The other five WAVs accompany the jump, landing, splash, collectible and ferry boarding. Effects/Action has ten aligned frames per burst. Play each once at 10 fps and flip vertically for an inverted landing.
